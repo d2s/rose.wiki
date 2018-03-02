@@ -1,0 +1,1 @@
+Custom footer for the rose Wiki.
